@@ -9,6 +9,20 @@
 <link rel="stylesheet" href="styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+.svc-card h3 { line-height: 1.25; }
+.svc-card .btn { white-space: nowrap; text-align: center; }
+.svc-card { position: relative; transition: transform .2s ease, box-shadow .2s ease; }
+.svc-card:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(168,85,247,0.25); }
+.svc-card .price-pill { background: rgba(168,85,247,0.15); border-color: rgba(168,85,247,0.5); color: #fff; font-size: 1.05rem; }
+.svc-hook { color: #d8b4fe !important; font-weight: 600; font-size: 0.98rem; line-height: 1.4; margin: 0 0 16px !important; }
+.svc-list { list-style: none; padding: 0; margin: 0 0 26px; }
+.svc-list li { position: relative; padding-left: 26px; margin-bottom: 10px; color: var(--muted); font-size: 0.92rem; line-height: 1.4; }
+.svc-list li::before { content: "\2713"; position: absolute; left: 0; top: 0; width: 18px; height: 18px; border-radius: 50%; background: var(--gold); color: #fff; font-size: 0.7rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.svc-list li strong { color: #fff; font-weight: 600; }
+.svc-popular { position: absolute; top: -13px; right: 18px; background: linear-gradient(90deg, var(--gold), var(--pink)); color: #fff; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; padding: 5px 12px; border-radius: 999px; }
+.svc-card.is-popular { border-color: rgba(168,85,247,0.6); box-shadow: 0 0 0 1px rgba(168,85,247,0.35), 0 10px 30px rgba(168,85,247,0.18); }
+</style>
 </head>
 <body>
 <header class="navbar">
@@ -40,29 +54,51 @@
     <h1 class="section-title">Explore Our Services</h1>
     <p class="section-sub">Choose the path that fits where you are in your job search.</p>
     <div class="grid grid-4">
-      <div class="card c-gold">
+      <div class="card c-gold svc-card">
         <span class="price-pill">$597</span>
         <h3>Resume + LinkedIn Alignment</h3>
-        <p>30 days of LinkedIn content written for you and built from your story, with your resume and LinkedIn aligned so your story matches everywhere.</p>
-        <a class="btn btn-gold btn-sm" href="resume-linkedin-alignment.html">Learn more</a>
+        <p class="svc-hook">Stay visible for 30 straight days without writing a word.</p>
+        <ul class="svc-list">
+          <li><strong>30 days of posts</strong> written from your story</li>
+          <li>Resume and LinkedIn <strong>telling one story</strong></li>
+          <li>A simple plan for <strong>when to post</strong></li>
+        </ul>
+        <a class="btn btn-gold btn-sm" href="resume-linkedin-alignment.html">See details &rarr;</a>
       </div>
-      <div class="card c-pink">
+      <div class="card c-pink svc-card is-popular">
+        <span class="svc-popular">MOST POPULAR</span>
         <span class="price-pill">$795</span>
         <h3>LinkedIn and Resume Positioning Package</h3>
-        <p>A complete LinkedIn overhaul, a story driven About section, 10 content posts written for you, and 1 hour of interview prep with a 75 question workbook you get to keep.</p>
-        <a class="btn btn-gold btn-sm" href="linkedin-positioning-package.html">Learn more</a>
+        <p class="svc-hook">The full makeover that gets recruiters calling you.</p>
+        <ul class="svc-list">
+          <li><strong>Complete LinkedIn overhaul</strong></li>
+          <li><strong>Story driven About</strong> section</li>
+          <li><strong>10 posts</strong> written for you</li>
+          <li><strong>1 hour interview prep</strong> plus the 75 question workbook you keep</li>
+        </ul>
+        <a class="btn btn-gold btn-sm" href="linkedin-positioning-package.html">See details &rarr;</a>
       </div>
-      <div class="card c-teal">
+      <div class="card c-teal svc-card">
         <span class="price-pill">$4,500</span>
         <h3>The Headhunter in Your Corner</h3>
-        <p>90 days of one on one executive coaching with a working headhunter, from your new resume all the way to your signed offer.</p>
-        <a class="btn btn-gold btn-sm" href="headhunter-in-your-corner.html">Learn more</a>
+        <p class="svc-hook">A working headhunter on your side for 90 days.</p>
+        <ul class="svc-list">
+          <li><strong>12 one on one</strong> strategy calls</li>
+          <li>New <strong>resume, LinkedIn and 10 posts</strong> included</li>
+          <li>Coaching all the way to your <strong>signed offer</strong></li>
+        </ul>
+        <a class="btn btn-gold btn-sm" href="headhunter-in-your-corner.html">See details &rarr;</a>
       </div>
-      <div class="card c-blue">
+      <div class="card c-blue svc-card">
         <span class="price-pill">$32.97</span>
         <h3>Video Authority Toolkit</h3>
-        <p>A self paced system to start using video immediately, no equipment or experience needed.</p>
-        <a class="btn btn-gold btn-sm" href="extreme-video-authority.html">Learn more</a>
+        <p class="svc-hook">Stand out on camera, starting today.</p>
+        <ul class="svc-list">
+          <li><strong>Self paced</strong>, start right away</li>
+          <li><strong>No equipment</strong> or experience needed</li>
+          <li>Scripts that make <strong>recruiters remember you</strong></li>
+        </ul>
+        <a class="btn btn-gold btn-sm" href="extreme-video-authority.html">See details &rarr;</a>
       </div>
     </div>
     <div class="text-center mt-40">
