@@ -1,0 +1,54 @@
+{
+  "redirects": [
+    {
+      "source": "/resume-strategy-session",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/extreme-resume-makeover",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-packages",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/get-found-on-linkedin",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/resume-services",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/resume-strategy-session.html",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/extreme-resume-makeover.html",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/linkedin-packages.html",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/get-found-on-linkedin.html",
+      "destination": "/services.html",
+      "permanent": true
+    },
+    {
+      "source": "/resume-services.html",
+      "destination": "/services.html",
+      "permanent": true
+    }
+  ]
+}
