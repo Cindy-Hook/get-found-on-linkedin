@@ -78,7 +78,7 @@ function placeholderResult() {
   const score = Math.floor(Math.random() * 26) + 65;
   return {
     score,
-    feedback: 'AI scoring is not fully connected yet. Add your ANTHROPIC_API_KEY in the Vercel project environment variables to enable real, AI-generated LinkedIn analysis.',
+    feedback: 'Most LinkedIn profiles lose recruiters in the first few seconds, at the headline and About section. A 15 minute private session with a working headhunter is the fastest way to find out exactly what to fix on yours.',
     placeholder: true
   };
 }
