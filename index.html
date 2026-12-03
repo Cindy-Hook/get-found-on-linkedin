@@ -14,6 +14,14 @@
 /* Hero fills the first screen; testimonials start below */
 .hero { min-height: calc(100vh - 65px); min-height: calc(100svh - 65px); display: flex; align-items: center; box-sizing: border-box; }
 .hero > .container { width: 100%; }
+.hero > .container { max-width: 1280px; }
+.hero .eyebrow-badge { font-size: clamp(13px, 1.1vw, 16px); padding: 10px 20px; }
+.hero .eyebrow-text { font-size: clamp(18px, 1.5vw, 22px); max-width: 660px; }
+.hero h1 { font-size: clamp(42px, 4.6vw, 68px); line-height: 1.1; }
+.hero .hero-divider { max-width: 660px; }
+.hero p { font-size: clamp(18px, 1.45vw, 21px); max-width: 660px; line-height: 1.6; }
+.hero .btn { font-size: clamp(16px, 1.3vw, 19px); padding: 18px 36px; }
+.hero .hero-image img { max-width: 560px; width: 100%; }
 </style>
 </head>
 <body>
