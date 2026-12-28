@@ -3,6 +3,13 @@ const navToggle = document.getElementById('navToggle');
 const navLinks = document.getElementById('navLinks');
 if (navToggle && navLinks) {
   navToggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+  // Close the menu after a link is tapped, so same page links are not hidden behind it
+  navLinks.querySelectorAll('a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      navLinks.classList.remove('open');
+      navLinks.querySelectorAll('.nav-dropdown.open').forEach(function (d) { d.classList.remove('open'); });
+    });
+  });
 }
 
 // Dropdown menus (Services / LinkedIn-Only Packages)
