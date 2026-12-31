@@ -60,5 +60,11 @@
       "destination": "/services.html",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/video-introductions/:path*",
+      "destination": "https://www.hellobyvideo.com/gfoli/:path*"
+    }
   ]
 }
