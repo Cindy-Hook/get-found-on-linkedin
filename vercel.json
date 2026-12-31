@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/video-introductions{/}?",
+      "destination": "/video-introductions/index.html",
+      "permanent": false
+    },
+    {
       "source": "/resume-scorer.html",
       "destination": "/services.html",
       "permanent": true
