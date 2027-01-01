@@ -1,0 +1,28 @@
+/* Navy, white and red theme for the Video Introductions page */
+.eyebrow-badge { border: 0; padding: 0; margin-bottom: 14px; }
+.vi-hero h1 { font-weight: 800; letter-spacing: -0.03em; }
+.vi-hero h1 span { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: var(--gold); }
+.vi-showcase { background: var(--soft); border-color: var(--card-border); border-radius: 12px; box-shadow: none; }
+.vi-dm { background: #ffffff; border-radius: 10px; }
+.vi-avatar { background: var(--navy); }
+.vi-dm-head .vi-avatar { color: #ffffff; }
+.vi-dm-video { background: var(--navy); border-radius: 8px; }
+.vi-ico { background: var(--soft); color: var(--navy); border-radius: 8px; }
+.vi-path, .vi-panel { border-radius: 10px; }
+.vi-path li i { background: var(--soft); color: var(--navy); }
+.vi-path-new { border: 2px solid var(--navy); box-shadow: none; }
+.vi-path-new li i { background: var(--navy); color: #ffffff; }
+.vi-tabs button { border-radius: 8px; }
+.vi-tabs button:hover { border-color: var(--navy); color: var(--navy); }
+.vi-tabs button[aria-selected="true"] { background: var(--navy); border-color: var(--navy); color: #ffffff; }
+.vi-example { background: var(--soft); border-color: transparent; border-radius: 10px; }
+.vi-price { background: #ffffff; border: 1px solid var(--card-border); border-radius: 10px; }
+.vi-price-main { border: 2px solid var(--navy); }
+.vi-amount, .vi-tiers b, .vi-calc-each b { color: var(--navy); }
+.vi-calc input[type="number"] { background: #ffffff; color: var(--navy); border: 1px solid #8a96aa; border-radius: 8px; }
+.vi-calc input[type="range"] { accent-color: var(--gold); }
+.vi-calc-scale span:nth-child(2) { color: var(--navy); }
+.vi-cta { background: var(--navy); border-radius: 12px; box-shadow: none; }
+.vi-cta h2 { color: #ffffff; }
+.vi-cta .btn { background: var(--gold); color: #ffffff; }
+.vi-cta .btn:hover { background: var(--gold-dark); }
