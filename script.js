@@ -123,3 +123,8 @@ function initScorerForm(config) {
     resultBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
   }
 }
+
+// Keep the footer year current on every page
+document.querySelectorAll('footer p').forEach(function (p) {
+  p.textContent.indexOf('\u00A9') === 0 && (p.textContent = p.textContent.replace(/\d{4}/, new Date().getFullYear()));
+});
