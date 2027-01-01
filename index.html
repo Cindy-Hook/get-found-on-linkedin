@@ -9,33 +9,61 @@
 <meta name="google-site-verification" content="uay1gNjLd323ZVPv0D-68HWKMSZqOlz3kZgvuQkkui4" />
 <link rel="stylesheet" href="styles.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-/* Hero fills the first screen; testimonials start below */
-.hero { min-height: calc(100vh - 65px); min-height: calc(100svh - 65px); display: flex; align-items: center; box-sizing: border-box; }
-.hero > .container { width: 100%; }
-.nav-inner, main .container, .hero > .container { max-width: 1240px; }
-@media (min-width: 900px) { .hero .hero-grid { grid-template-columns: 1.25fr 0.75fr; } }
-.hero .eyebrow-badge { font-size: clamp(13px, 1.1vw, 16px); padding: 10px 20px; }
-.hero .eyebrow-text { font-size: clamp(18px, 1.5vw, 22px); max-width: 660px; }
-.hero h1 { font-size: clamp(40px, 3.4vw, 48px); line-height: 1.1; }
-.hero .hero-divider { max-width: 660px; }
-.hero p { font-size: clamp(18px, 1.45vw, 21px); max-width: 660px; line-height: 1.6; }
-.hero .hero-ctas { max-width: 660px; }
-.hero .btn { font-size: clamp(16px, 1.3vw, 19px); padding: 18px 36px; }
-.hero p strong, .hero .hero-lead { color: #ffffff; }
-.hero { padding: 36px 0 40px; }
-.hero p.hero-lead, .hero p { max-width: 760px; }
-.hero-list { list-style: none; padding: 0; margin: 0 0 20px; max-width: 780px; }
-.hero-list li { position: relative; padding-left: 32px; margin-bottom: 10px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.5; }
-.hero-list li::before { content: "\2713"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
-.hero .hero-links { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 22px; font-size: 16px; }
-.hero-links a { color: #c99bff; text-decoration: underline; }
-.video-section { text-align: center; }
-.video-section video { display: block; width: 100%; max-width: 900px; aspect-ratio: 16 / 9; margin: 0 auto 30px; border-radius: 20px; border: 1px solid var(--card-border); background: #000; }
-.hero .hero-image { display: flex; justify-content: center; }
-.hero .hero-image img { max-width: 480px; width: 100%; border-radius: 24px; }
-@media (max-width: 860px) { .hero .hero-grid { gap: 22px; } .hero .hero-image { order: -1; justify-content: flex-start; } .hero .hero-image img { max-width: 170px; margin: 0; border-radius: 18px; } }
+.nav-inner, main .container { max-width: 1200px; }
+main p { margin: 0 0 18px; }
+.hero { padding: 72px 0 80px; }
+.hero .hero-grid { grid-template-columns: 1fr 1.05fr; gap: 64px; align-items: center; }
+.hero h1 { font-size: clamp(2.5rem, 4.3vw, 3.7rem); font-weight: 800; line-height: 1.04; letter-spacing: -0.03em; margin: 0 0 24px; }
+.hero p { font-size: 1.2rem; line-height: 1.55; max-width: 30em; color: var(--muted); }
+.hero .hero-lead { color: var(--navy); font-weight: 600; }
+.hero .btn, .closing .btn { font-size: 1.05rem; padding: 17px 30px; }
+.text-link { display: inline-block; margin-top: 22px; color: var(--navy); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.hero video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--navy); }
+.hero figcaption { margin-top: 14px; font-weight: 600; color: var(--navy); }
+.hero figure { margin: 0; }
+.offer { background: var(--soft); }
+.offer .section-title, .results .section-title, .faq .section-title { font-size: clamp(1.9rem, 3.2vw, 2.7rem); font-weight: 800; letter-spacing: -0.025em; }
+.offer-intro { font-size: 1.15rem; max-width: 36em; color: var(--muted); }
+.offer-list { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: 64px; }
+.offer-list li { border-top: 2px solid var(--navy); padding: 18px 0 30px; color: var(--muted); }
+.offer-list strong { display: block; color: var(--navy); font-size: 1.25rem; margin-bottom: 4px; letter-spacing: -0.01em; }
+.homework { background: var(--navy); color: #ffffff; }
+.homework p { margin: 0; font-size: clamp(1.6rem, 3.3vw, 2.6rem); font-weight: 700; line-height: 1.2; letter-spacing: -0.02em; max-width: 24em; }
+.results .testimonial-wrap { margin-top: 56px; gap: 48px; align-items: center; }
+.results .testimonial { background: none; border: 0; padding: 0; text-align: left; }
+.results .testimonial p { max-width: 36em; }
+.video-frame, .testimonial-photo { border-radius: 10px; }
+.results .video-frame { height: auto; padding-top: 0; aspect-ratio: 16 / 9; background: var(--navy); }
+.faq .section-title { margin: 16px 0; }
+.about { background: var(--soft); }
+.about-grid { display: grid; grid-template-columns: 340px 1fr; gap: 64px; align-items: center; }
+.about-grid img { width: 100%; display: block; border-radius: 10px; }
+.about-grid p { color: var(--muted); font-size: 1.1rem; max-width: 34em; }
+.about-grid h2 { font-size: clamp(1.9rem, 3.2vw, 2.7rem); font-weight: 800; letter-spacing: -0.025em; margin: 0 0 20px; }
+.faq .container { display: grid; grid-template-columns: 1fr 2fr; gap: 64px; align-items: start; }
+.faq details { border-top: 1px solid var(--card-border); }
+.faq details:last-child { border-bottom: 1px solid var(--card-border); }
+.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 24px; padding: 22px 0; font-size: 1.15rem; font-weight: 700; color: var(--navy); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-weight: 500; font-size: 1.6rem; line-height: 1; color: var(--gold); }
+.faq details[open] summary::after { content: "\2212"; }
+.faq details p { color: var(--muted); max-width: 38em; margin: 0 0 24px; }
+.faq details a { color: var(--navy); text-decoration: underline; }
+.closing { background: var(--navy); }
+.closing h2 { color: #ffffff; font-size: clamp(2.1rem, 4.2vw, 3.4rem); font-weight: 800; letter-spacing: -0.03em; margin: 0 0 16px; }
+.closing p { color: #d7deea; font-size: 1.15rem; max-width: 32em; margin-bottom: 30px; }
+footer { border-top: 1px solid rgba(255,255,255,0.18); }
+@media (max-width: 860px) {
+  .hero { padding: 40px 0 56px; }
+  .hero .hero-grid, .about-grid, .faq .container { grid-template-columns: 1fr; gap: 36px; }
+  .hero .btn { width: 100%; text-align: center; }
+  .offer-list { grid-template-columns: 1fr; }
+  .about-grid img { max-width: 260px; }
+  .results .testimonial-wrap { gap: 24px; }
+  .faq .container { gap: 12px; }
+}
 </style>
 </head>
 <body>
@@ -67,90 +95,146 @@
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <span class="eyebrow-badge">26 YEARS AS A HEADHUNTER</span>
       <h1>You're qualified. Recruiters still can't find you.</h1>
-      <p class="hero-lead">I'm Cindy Hook. I overhaul your LinkedIn and rewrite your resume.</p>
+      <p class="hero-lead">I'm Cindy Hook, a headhunter for 26 years. I overhaul your LinkedIn and rewrite your resume.</p>
       <p>This is not for everybody. It's for leaders who are done being overlooked.</p>
-      <p>Don't know how to fix your LinkedIn profile? You don't have to. I do the whole overhaul for you. You answer my questions, and I write every word.</p>
-      <ul class="hero-list">
-        <li><strong>Written by a headhunter.</strong> I know what gets you the call and what gets you skipped.</li>
-        <li><strong>I do the work.</strong> No templates and no blank page. You get a finished profile, ready to go.</li>
-        <li><strong>Your complete LinkedIn overhaul.</strong> Headline, About, experience and featured section, rebuilt so recruiters find you and remember you.</li>
-        <li><strong>A resume that matches.</strong> Rewritten around your real wins and numbers, so hiring leaders see your value in seconds.</li>
-        <li><strong>10 posts in your voice,</strong> so people see you as the leader you are.</li>
-        <li><strong>1 hour of interview prep with me,</strong> so you walk in ready.</li>
-      </ul>
-      <p><strong>Yes, there's homework. 75 questions. Then I write the LinkedIn and resume you should have had years ago.</strong></p>
       <div class="hero-ctas">
         <a class="btn btn-gold" href="https://calendly.com/cindyhook/15-minute-strategy-call" target="_blank" rel="noopener">Book a 15 Minute Call</a>
         <a class="btn btn-outline" href="services.html">See Services</a>
       </div>
-      <p class="hero-links"><a href="https://api.givetech.co/widget/form/gvDqDeyMeKFW7IXVdpMV" target="_blank" rel="noopener">Take the free LinkedIn test</a></p>
+      <a class="text-link" href="https://api.givetech.co/widget/form/gvDqDeyMeKFW7IXVdpMV" target="_blank" rel="noopener">Take the free LinkedIn test</a>
     </div>
-    <div class="hero-image">
-      <img src="assets/cindy-hook.jpg" alt="Cindy Hook, headhunter and founder of Get Found on LinkedIn">
-    </div>
+    <figure id="watch">
+      <video controls playsinline preload="metadata" poster="assets/cindy-video-poster.jpg" aria-label="Cindy Hook explains why recruiters skip your LinkedIn">
+        <source src="assets/cindy-video.mp4" type="video/mp4">
+      </video>
+      <figcaption>Watch: why recruiters are skipping you (1 minute)</figcaption>
+    </figure>
   </div>
 </section>
 
-<section class="section video-section" id="watch">
+<section class="section offer">
   <div class="container">
-    <h2 class="section-title">Why Recruiters Are Skipping You</h2>
-    <video controls playsinline preload="metadata" poster="assets/cindy-video-poster.jpg" aria-label="Cindy Hook explains why recruiters skip your LinkedIn">
-      <source src="assets/cindy-video.mp4" type="video/mp4">
-    </video>
-    <a class="btn btn-gold" href="https://calendly.com/cindyhook/15-minute-strategy-call" target="_blank" rel="noopener">Book a 15 Minute Call</a>
+    <h2 class="section-title">I do the whole overhaul for you</h2>
+    <p class="offer-intro">Don't know how to fix your LinkedIn profile? You don't have to. You answer my questions, and I write every word.</p>
+    <ul class="offer-list">
+      <li><strong>Written by a headhunter</strong>I know what gets you the call and what gets you skipped.</li>
+      <li><strong>A finished profile</strong>No templates and no blank page. You get it done and ready to go.</li>
+      <li><strong>Your complete LinkedIn overhaul</strong>Headline, About, experience and featured section, rebuilt so recruiters find you and remember you.</li>
+      <li><strong>A resume that matches</strong>Rewritten around your real wins and numbers, so hiring leaders see your value in seconds.</li>
+      <li><strong>10 posts in your voice</strong>So people see you as the leader you are.</li>
+      <li><strong>1 hour of interview prep with me</strong>So you walk in ready.</li>
+    </ul>
   </div>
 </section>
 
-<section class="section">
-    <div class="container">
-      <div class="testimonial-wrap">
-        <div class="testimonial-video">
-          <div class="video-frame">
-            <iframe src="https://www.loom.com/embed/1ba4bc908fc945bd8a27e45135160e45?hideEmbedTopBar=true&amp;hide_share=true&amp;hide_owner=true&amp;hide_title=true" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe>
-          </div>
-        </div>
-        <div class="testimonial text-center">
-          <h3>From Silence to Multiple Job Offers</h3>
-          <p>After being laid off, this candidate invested thousands in outplacement services and a professionally written resume, only to be told the search could take 12 to 18 months.</p>
+<section class="section homework">
+  <div class="container">
+    <p>Yes, there's homework. 75 questions. Then I write the LinkedIn and resume you should have had years ago.</p>
+  </div>
+</section>
+
+<section class="section results">
+  <div class="container">
+    <h2 class="section-title">They were getting skipped too</h2>
+    <div class="testimonial-wrap">
+      <div class="testimonial-video"><div class="video-frame"><iframe title="Client video: how Cindy helped me land" src="https://www.loom.com/embed/1ba4bc908fc945bd8a27e45135160e45?hideEmbedTopBar=true&amp;hide_share=true&amp;hide_owner=true&amp;hide_title=true" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></div></div>
+      <div class="testimonial">
+        <h3>From Silence to Multiple Job Offers</h3>
+        <p>After being laid off, this candidate invested thousands in outplacement services and a professionally written resume, only to be told the search could take 12 to 18 months.</p>
           <p>Months later, after entering the market, they heard... nothing.</p>
           <p>Then they discovered Cindy Hook.</p>
           <p>What started as a career strategy session quickly became a complete LinkedIn, Resume and job search transformation. With expert guidance, accountability, and a clear strategy, they went from being repeatedly ghosted to receiving multiple job offers.</p>
           <p>Today, they're starting an exciting new role, on their own terms.</p>
-        </div>
       </div>
     </div>
-  </section>
-  
-<section class="section"><div class="container"><div class="testimonial-wrap" style="align-items: flex-start;"><div class="testimonial-video"><div class="video-frame" style="aspect-ratio: 16 / 9; height: auto;"><iframe src="https://www.loom.com/embed/0290ab13ae3744ef9cf6aacddf59a699?hideEmbedTopBar=true&amp;hide_share=true&amp;hide_owner=true&amp;hide_title=true" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></div></div><div class="testimonial text-center"><h3>41 Years of Experience, Finally Getting Noticed</h3><p>A recruiter-perspective profile overhaul got this 41-year property management veteran noticed and landed a new role worth relocating for.</p></div></div></div></section>
-
-<section class="section">
-    <div class="container">
-      <div class="testimonial-wrap">
-        <div class="testimonial-video">
-          <div class="testimonial-photo">
-            <img src="assets/david-kinney.jpg" alt="David Patrick Kinney, hospitality sales executive">
-          </div>
-        </div>
-        <div class="testimonial text-center">
-          <h3>Tough Love That Rebuilt His Career Story</h3>
-          <p>&ldquo;When Louisville and I parted, I didn't know what I was going to do. I felt lost and heartbroken.</p>
+    <div class="testimonial-wrap">
+      <div class="testimonial-video"><div class="video-frame"><iframe title="Client video: how a LinkedIn profile helped her land a job" src="https://www.loom.com/embed/0290ab13ae3744ef9cf6aacddf59a699?hideEmbedTopBar=true&amp;hide_share=true&amp;hide_owner=true&amp;hide_title=true" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen></iframe></div></div>
+      <div class="testimonial">
+        <h3>41 Years of Experience, Finally Getting Noticed</h3>
+        <p>A recruiter-perspective profile overhaul got this 41-year property management veteran noticed and landed a new role worth relocating for.</p>
+      </div>
+    </div>
+    <div class="testimonial-wrap">
+      <div class="testimonial-video"><div class="testimonial-photo"><img src="assets/david-kinney.jpg" alt="David Patrick Kinney, hospitality sales executive"></div></div>
+      <div class="testimonial">
+        <h3>Tough Love That Rebuilt His Career Story</h3>
+        <p>&ldquo;When Louisville and I parted, I didn't know what I was going to do. I felt lost and heartbroken.</p>
           <p>Cindy didn't just pick me up off the ground. She got me to work. It was tough love from the get go.</p>
           <p>She gave me 75 questions written just for me. What I thought would take 2 days took 3 months, but I created my story and what I wanted my next chapter to look like. I learned a whole lot about myself and found the inner strength I had all along.</p>
           <p>She did what she said she would do, and I did all of the work because she made me. It worked.</p>
           <p>This isn't a sales pitch. It's a note of gratitude. She's worth the price of admission.&rdquo;</p>
           <p class="testimonial-name">Hospitality Sales Executive</p>
-        </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+
+<section class="section about">
+  <div class="container about-grid">
+    <img src="assets/cindy-hook.jpg" alt="Cindy Hook, headhunter and founder of Get Found on LinkedIn">
+    <div>
+      <h2>I'm the person on the other side of the search</h2>
+      <p>I started in recruiting in Boston in 2000, with a phone and a fax machine. I've been finding leaders ever since.</p>
+      <p>In 2013 I founded Lifestyle Recruiters, my own executive search firm. I still run it today, and I wrote a book about the business called Confessions of a Headhunter.</p>
+      <p>So when I rewrite your LinkedIn, I'm not guessing what recruiters want. I am one.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section faq" id="faq">
+  <div class="container">
+    <h2 class="section-title">Questions people ask me first</h2>
+    <div>
+      <details>
+        <summary>Who is this for?</summary>
+        <p>If you want to fix it yourself, anyone can. My <a href="services.html#do-it-yourself">do it yourself playbook</a> works at any level. If you want me to do the whole overhaul for you, that's for managers and above in the US and Canada.</p>
+      </details>
+      <details>
+        <summary>Do you write it, or do I?</summary>
+        <p>I write it. You answer my 75 questions with real stories and real numbers. I turn your answers into your LinkedIn, your resume and your 10 posts.</p>
+      </details>
+      <details>
+        <summary>How much work is the homework?</summary>
+        <p>Real work. One client thought it would take 2 days and it took him 3 months. How fast it goes is up to you. The sooner you finish, the sooner I can write.</p>
+      </details>
+      <details>
+        <summary>What happens on the 15 minute call?</summary>
+        <p>I look at your LinkedIn the way I look at it when I'm deciding who to call. Then I tell you why you're getting skipped and what to fix first. If I can help you, I'll tell you which service fits.</p>
+      </details>
+      <details>
+        <summary>I still have a job. Will my boss know?</summary>
+        <p>A strong profile doesn't say you're looking. It says you're good at what you do. Tell me on the call that you're looking quietly, and I'll write it that way.</p>
+      </details>
+      <details>
+        <summary>Do I have to post on LinkedIn?</summary>
+        <p>It helps, because people remember who they see. That's why I write your first 10 posts for you, in your voice.</p>
+      </details>
+      <details>
+        <summary>Can you guarantee me a job?</summary>
+        <p>No, and don't trust anyone who says they can. I get you found and ready. You still have to take the calls and win the interviews.</p>
+      </details>
+      <details>
+        <summary>What does it cost?</summary>
+        <p>It depends on how much help you want. Every service and price is on the <a href="services.html">services page</a>.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section closing">
+  <div class="container">
+    <h2>Stop getting skipped.</h2>
+    <p>15 minutes. Me and you. I'll tell you what nobody else will about your LinkedIn.</p>
+    <a class="btn btn-gold" href="https://calendly.com/cindyhook/15-minute-strategy-call" target="_blank" rel="noopener">Book a 15 Minute Call</a>
+  </div>
+</section>
 </main>
 
 <footer>
   <div class="container">
     <p>&copy; 2027 Get Found on LinkedIn. All rights reserved.</p>
-    <p><a href="index.html">Back Home</a></p>
+    <p>Get Found on LinkedIn is an independent business and is not affiliated with LinkedIn Corporation.</p>
   </div>
 </footer>
 <script src="script.js"></script>

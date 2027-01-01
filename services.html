@@ -13,15 +13,14 @@
 .svc-card h3 { line-height: 1.25; }
 .svc-card .btn { white-space: nowrap; text-align: center; }
 .svc-card { position: relative; transition: transform .2s ease, box-shadow .2s ease; }
-.svc-card:hover { transform: translateY(-4px); box-shadow: 0 14px 34px rgba(168,85,247,0.25); }
-.svc-card .price-pill { background: rgba(168,85,247,0.15); border-color: rgba(168,85,247,0.5); color: #fff; font-size: 1.05rem; }
-.svc-hook { color: #d8b4fe !important; font-weight: 600; font-size: 0.98rem; line-height: 1.4; margin: 0 0 16px !important; }
+.svc-card .price-pill { background: var(--soft); border-color: var(--card-border); color: var(--navy); font-size: 1.05rem; }
+.svc-hook { color: var(--navy) !important; font-weight: 600; font-size: 0.98rem; line-height: 1.4; margin: 0 0 16px !important; }
 .svc-list { list-style: none; padding: 0; margin: 0 0 26px; }
 .svc-list li { position: relative; padding-left: 26px; margin-bottom: 10px; color: var(--muted); font-size: 0.92rem; line-height: 1.4; }
 .svc-list li::before { content: "\2713"; position: absolute; left: 0; top: 0; width: 18px; height: 18px; border-radius: 50%; background: var(--gold); color: #fff; font-size: 0.7rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
-.svc-list li strong { color: #fff; font-weight: 600; }
-.svc-popular { position: absolute; top: -13px; right: 18px; background: linear-gradient(90deg, var(--gold), var(--pink)); color: #fff; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; padding: 5px 12px; border-radius: 999px; }
-.svc-card.is-popular { border-color: rgba(168,85,247,0.6); box-shadow: 0 0 0 1px rgba(168,85,247,0.35), 0 10px 30px rgba(168,85,247,0.18); }
+.svc-list li strong { color: var(--navy); font-weight: 600; }
+.svc-popular { position: absolute; top: -13px; right: 18px; background: var(--gold); color: #fff; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; padding: 5px 12px; border-radius: 999px; }
+.svc-card.is-popular { border-color: var(--gold); border-top-color: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
 </style>
 </head>
 <body>

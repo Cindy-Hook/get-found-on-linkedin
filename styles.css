@@ -1,14 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap');
 :root {
-  --bg: #0a0a14;
-  --gold: #a855f7;
-  --gold-dark: #7c3aed;
-  --pink: #6366f1;
-  --blue: #3b82f6;
-  --teal: #0a66c2;
-  --text: #ffffff;
-  --muted: #c7c7d1;
-  --card-bg: rgba(255,255,255,0.04);
-  --card-border: rgba(255,255,255,0.12);
+  --bg: #ffffff;
+  --gold: #b3162e;        /* accent: Cindy's red glasses */
+  --gold-dark: #8f1024;
+  --pink: #b3162e;
+  --blue: #1c3a68;
+  --teal: #1c3a68;
+  --navy: #14233f;
+  --text: #14233f;
+  --muted: #47536a;
+  --card-bg: #ffffff;
+  --card-border: #d5dce7;
+  --soft: #f1f4f9;
   --max-width: 1100px;
 }
 
@@ -192,3 +195,29 @@ footer a { color: var(--gold); }
 .price-grid .investment-box { margin: 0; max-width: none; }
 .price-grid .investment-box p { color: var(--muted); margin: 6px 0 0; }
 .page-copy .testimonial { margin: 40px 0 0; }
+
+/* Professional theme, January 2027: navy, white and red */
+body { background: var(--bg); font-family: 'Schibsted Grotesk', 'Segoe UI', Arial, sans-serif; }
+h1, h2, h3, h4 { color: var(--navy); letter-spacing: -0.015em; line-height: 1.15; }
+.navbar { background: var(--navy); border-bottom: 0; backdrop-filter: none; }
+.nav-logo, .nav-toggle { color: #ffffff; }
+.nav-toggle { border-color: rgba(255,255,255,0.4); }
+.nav-links a, .nav-dropdown-toggle { color: #d7deea; }
+.nav-links a:hover, .nav-links a.active, .nav-dropdown-toggle:hover, .nav-dropdown.open .nav-dropdown-toggle, .nav-dropdown.active .nav-dropdown-toggle { color: #ffffff; }
+.nav-links a.active { font-weight: 700; }
+.nav-dropdown-menu { background: var(--navy); border-color: rgba(255,255,255,0.18); }
+.nav-dropdown-menu a:hover, .nav-dropdown-menu a.active { background: rgba(255,255,255,0.1); color: #ffffff; }
+.btn { border-radius: 8px; }
+.btn:hover { transform: none; }
+.btn-gold { background: var(--gold); color: #ffffff; }
+.btn-gold:hover { background: var(--gold-dark); }
+.btn-outline { border-color: var(--navy); color: var(--navy); }
+.btn-outline:hover { background: var(--navy); color: #ffffff; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #6f9be0; outline-offset: 3px; }
+.card, .card.c-gold, .card.c-pink, .card.c-blue, .card.c-orange { border-top: 4px solid var(--navy); border-radius: 10px; }
+.tag { border: 0; padding: 0; border-radius: 0; }
+.testimonial, .investment-box, .phase { background: var(--soft); border-color: transparent; border-radius: 10px; }
+.phase { border-left-color: var(--navy); }
+.price-pill { color: var(--navy); }
+footer { background: var(--navy); border-top: 0; color: #c3ccdb; }
+footer a { color: #ffffff; text-decoration: underline; }
