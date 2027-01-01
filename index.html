@@ -15,15 +15,22 @@
 .hero { min-height: calc(100vh - 65px); min-height: calc(100svh - 65px); display: flex; align-items: center; box-sizing: border-box; }
 .hero > .container { width: 100%; }
 .hero > .container { max-width: 1440px; }
-@media (min-width: 900px) { .hero .hero-grid { grid-template-columns: auto 1fr; } }
+@media (min-width: 900px) { .hero .hero-grid { grid-template-columns: 1.25fr 0.75fr; } }
 .hero .eyebrow-badge { font-size: clamp(13px, 1.1vw, 16px); padding: 10px 20px; }
 .hero .eyebrow-text { font-size: clamp(18px, 1.5vw, 22px); max-width: 660px; }
 .hero h1 { font-size: clamp(40px, 4vw, 60px); line-height: 1.1; }
-@media (min-width: 900px) { .hero h1 { white-space: nowrap; } }
 .hero .hero-divider { max-width: 660px; }
 .hero p { font-size: clamp(18px, 1.45vw, 21px); max-width: 660px; line-height: 1.6; }
 .hero .hero-ctas { max-width: 660px; }
 .hero .btn { font-size: clamp(16px, 1.3vw, 19px); padding: 18px 36px; }
+.hero p strong, .hero .hero-lead { color: #ffffff; }
+.hero { padding: 36px 0 40px; }
+.hero p.hero-lead, .hero p { max-width: 760px; }
+.hero-list { list-style: none; padding: 0; margin: 0 0 20px; max-width: 780px; }
+.hero-list li { position: relative; padding-left: 32px; margin-bottom: 10px; font-size: clamp(17px, 1.35vw, 20px); line-height: 1.5; }
+.hero-list li::before { content: "\2713"; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+.hero .hero-links { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 22px; font-size: 16px; }
+.hero-links a { color: #c99bff; text-decoration: underline; }
 .hero .hero-image { display: flex; justify-content: center; }
 .hero .hero-image img { max-width: 680px; width: 100%; }
 </style>
@@ -57,18 +64,24 @@
 <section class="hero">
   <div class="container hero-grid">
     <div>
-      <span class="eyebrow-badge">RESUME STRATEGY &middot; LINKEDIN VISIBILITY &middot; VIDEO AUTHORITY</span>
-      <p class="eyebrow-text">The Career Transformation System for High-Achievers</p>
-      <h1>Get Found on LinkedIn</h1>
-      <hr class="hero-divider">
-      <p>Your next opportunity shouldn't depend on luck, it should be engineered.</p>
-      <p>The professionals who get recruited are the ones whose value is impossible to ignore.</p>
-      <p>We make sure the right people see yours, through a standout resume, strong LinkedIn presence, and a personal brand that positions you as the obvious choice.</p>
+      <span class="eyebrow-badge">26 YEARS AS A HEADHUNTER</span>
+      <h1>You're qualified. Recruiters still can't find you.</h1>
+      <p class="hero-lead">I'm Cindy Hook. I overhaul your LinkedIn and rewrite your resume.</p>
+      <p>This is not for everybody. It's for leaders who are done being overlooked.</p>
+      <p>Don't know how to fix your LinkedIn profile? You don't have to. I do the whole overhaul for you. You answer my questions, and I write every word.</p>
+      <ul class="hero-list">
+        <li><strong>Written by a headhunter.</strong> I know what gets you the call and what gets you skipped.</li>
+        <li><strong>I do the work.</strong> No templates and no blank page. You get a finished profile, ready to go.</li>
+        <li><strong>Your complete LinkedIn overhaul.</strong> Headline, About, experience and featured section, rebuilt so recruiters find you and remember you.</li>
+        <li><strong>A resume that matches.</strong> Rewritten around your real wins and numbers, so hiring leaders see your value in seconds.</li>
+        <li><strong>10 posts in your voice,</strong> so people see you as the leader you are.</li>
+        <li><strong>1 hour of interview prep with me,</strong> so you walk in ready.</li>
+      </ul>
+      <p><strong>Yes, there's homework. 75 questions. Then I write the LinkedIn and resume you should have had years ago. All of it for $797.</strong></p>
       <div class="hero-ctas">
-        <a class="btn btn-gold" href="https://calendly.com/cindyhook/15-minute-strategy-call" target="_blank" rel="noopener">15 Min Private Session</a>
-        <a class="btn btn-outline" href="https://api.givetech.co/widget/form/gvDqDeyMeKFW7IXVdpMV" target="_blank" rel="noopener">Free LinkedIn Test</a>
-        <a class="btn btn-outline" href="services.html">Explore Our Services</a>
+        <a class="btn btn-gold" href="linkedin-positioning-package.html">Get Started for $797</a>
       </div>
+      <p class="hero-links"><a href="https://calendly.com/cindyhook/15-minute-strategy-call" target="_blank" rel="noopener">Book a 15 minute private session</a><a href="https://api.givetech.co/widget/form/gvDqDeyMeKFW7IXVdpMV" target="_blank" rel="noopener">Take the free LinkedIn test</a></p>
     </div>
     <div class="hero-image">
       <img src="assets/image.png" alt="Get Found on LinkedIn badge logo">
@@ -89,7 +102,7 @@
           <p>After being laid off, this candidate invested thousands in outplacement services and a professionally written resume-only to be told the search could take 12 to 18 months.</p>
           <p>Months later, after entering the market, they heard... nothing.</p>
           <p>Then they discovered Cindy Hook.</p>
-          <p>What started as a free career strategy session quickly became a complete LinkedIn, Resume and job search transformation. With expert guidance, accountability, and a clear strategy, they went from being repeatedly ghosted to receiving multiple job offers.</p>
+          <p>What started as a career strategy session quickly became a complete LinkedIn, Resume and job search transformation. With expert guidance, accountability, and a clear strategy, they went from being repeatedly ghosted to receiving multiple job offers.</p>
           <p>Today, they're starting an exciting new role, on their own terms.</p>
         </div>
       </div>
