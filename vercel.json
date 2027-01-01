@@ -68,6 +68,10 @@
   ],
   "rewrites": [
     {
+      "source": "/video-introductions/index.html",
+      "destination": "/api/video-introductions"
+    },
+    {
       "source": "/video-introductions/:path*",
       "destination": "https://www.hellobyvideo.com/gfoli/:path*"
     }
